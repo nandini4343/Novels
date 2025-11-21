@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Novel Story Website</title>
+    <link rel="stylesheet" href="style1.css">
+    <script>
+        if(localStorage.getItem("isLoggedIn") !== "true"){
+            window.location.href = "login.html"; 
+        }
+        </script>
+</head>
+<script>
+    const loginBtn = document.querySelector(".login-btn");
+    const signupBtn = document.querySelector(".signup-btn");
+
+    if (localStorage.getItem("isLoggedIn") === "true") {
+        if (loginBtn) loginBtn.style.display = "none";
+        if (signupBtn) signupBtn.style.display = "none";
+    }
+</script>
+<script>
+    // function logoutUser() {
+    //     localStorage.removeItem("isLoggedIn");
+    //     window.location.href = "login.html";
+    // }
+    // </script>
+<body>
+     
+    <nav>
+        <div class="logo">Novel Library</div>
+        <!-- <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Novels</a></li>
+            <li><a href="#">Authors</a></li>
+            <li><a href="#">About</a></li>
+        </ul> -->
+        <ul>
+            <li><a href="index1.html">Home</a></li>
+            <li><a class="active" href="novels.html">Novels</a></li>
+            <li><a href="authors.html">Authors</a></li>
+            <li><a href="about.html">About</a></li>
+            <!-- <li><a href="login.html" class="login-btn">Login</a></li>
+        <li><a href="signup.html" class="signup-btn">Sign Up</a></li> -->
+        <li><a href="#" class="logout-btn" onclick="logoutUser()">Logout</a></li>
+
+        </ul>
+    </nav>
+    <!-- <div class="slider-container">
+        <div class="slides">
+            <img src="Images/pic2.png"alt="slide1">
+            <img src="Images/pic3.png"alt="slide2">
+            <img src="Images/pic4.png"alt="slide3">
+            <img src="Images/pic2.png"alt="slide1">
+            <img src="Images/pic3.png"alt="slide2">
+            <img src="Images/pic4.png"alt="slide6">
+        </div>
+    </div> -->
+    <div class="slider-container">
+        <div class="slides">
+            <img src="Images/pic2.png" alt="">
+            <img src="Images/pic3.png" alt="">
+            <img src="Images/pic4.png" alt="">
+    
+            <!-- Duplicate for infinite smooth loop -->
+            <img src="Images/pic2.png" alt="">
+            <img src="Images/pic3.png" alt="">
+            <img src="Images/pic4.png" alt="">
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="heading">Latest Novels</div>
+        <div class="books">
+
+            <div class="book-card">
+                <img src="Images/pic6.png">
+                <div class="book-title">Oyy abbayei</div>
+               
+              
+                <a class="btn" href="story1.html">Read Story</a>
+            </div>
+
+            <div class="book-card">
+                <img src="Images/pic7.png">
+                <div class="book-title">Oyy Venellamma</div>
+                
+                <a class="btn" href="story2.html">Read Story</a>
+            </div>
+
+            <div class="book-card">
+                <img src="Images/pic8.png">
+                <div class="book-title">Preyamaina neku</div>
+               
+                <a class="btn" href="story3.html">Read Story</a>
+            </div>
+
+            
+            <div class="book-card">
+                <img src="Images/pic1.png">
+                <div class="book-title">preyasi</div>
+               
+                <a class="btn" href="story4.html">Read Story</a>
+            </div>
+           
+
+        </div>
+    </div>
+
+    <div class="modal" id="storyModal">
+        <div class="modal-content">
+            <span class="close" onclick="closeStory()">✖</span>
+            <h2 id="storyTitle"></h2>
+            <p id="storyText"></p>
+        </div>
+    </div>
+
+    
+    <script src="script.js"></script>
+
+</body>
+<script>
+    function logoutUser() {
+        localStorage.removeItem("isLoggedIn");
+        window.location.href = "login.html";
+    }
+    </script>
+</html>

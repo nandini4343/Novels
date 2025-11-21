@@ -1,0 +1,176 @@
+/* body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial;
+    background: #fdfdfd;
+}
+
+nav {
+    background: #222;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 30px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+nav ul li a.active {
+    color: #ffcc00;
+}
+
+.about-container {
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+}
+
+.about-box {
+    width: 60%;
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px #ccc;
+}
+
+.profile {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    display: block;
+    margin: 0 auto 20px auto;
+    object-fit: cover;
+}
+
+.about-box h1 {
+    text-align: center;
+    margin-bottom: 20px;
+} */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", Arial, sans-serif;
+    
+    /* Beautiful Background Image */
+    background: url("Images/pic21.png") no-repeat center center fixed;
+    background-size: cover;
+
+    /* Add a slight dark overlay on top of the image */
+    position: relative;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.45);  /* Dark overlay */
+    backdrop-filter: blur(2px);
+    z-index: -1;
+}
+
+/* NAVBAR */
+nav {
+    background: rgba(0, 0, 0, 0.7);
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    backdrop-filter: blur(3px);
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 30px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    transition: .3s;
+}
+
+nav ul li a:hover {
+    color: #ffcc00;
+}
+
+nav ul li a.active {
+    color: #ffcc00;
+    font-weight: bold;
+}
+
+/* ABOUT PAGE MAIN AREA */
+.about-container {
+    display: flex;
+    justify-content: center;
+    padding: 60px 20px;
+}
+
+/* Glass Effect Box */
+.about-box {
+    width: 60%;
+    background: rgba(255,255,255,0.15);
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+    backdrop-filter: blur(12px); /* Glass Effect */
+    color: white;
+    animation: fadeInUp 0.7s ease-in-out;
+}
+
+/* PROFILE PIC */
+.profile {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    display: block;
+    margin: 0 auto 25px auto;
+    object-fit: cover;
+    border: 4px solid #ffcc00;
+}
+
+/* HEADINGS */
+.about-box h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.about-box p {
+    font-size: 17px;
+    line-height: 1.8;
+    text-align: center;
+}
+
+/* Fade-in animation */
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

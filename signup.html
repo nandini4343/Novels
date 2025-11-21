@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - Novel Library</title>
+    <link rel="stylesheet" href="signup.css">
+</head>
+
+<body>
+     <div class="left-side">
+                <img src="Images/pic17.png" class="side-img">
+                <h3 class="quote">“Every story begins with a single login.”</h3>
+            </div>
+
+<div class="container">
+    <form class="form-box" onsubmit="return signupUser(event)">
+        <h2>Create Account</h2>
+        
+        <div class="input-group">
+            <label>Name</label>
+            <input id="signupName" type="text" placeholder="Enter your name">
+            <p class="error" id="nameError"></p>
+        </div>
+
+        <div class="input-group">
+                            <label>Email</label>
+                             <input id="signupEmail" type="email" placeholder="Enter your email">
+                            <p class="error" id="emailError"></p>
+                            </div>
+                            <div class="input-group">
+                                  <label>Password</label>
+                                  <input id="signupPassword" type="password" placeholder="Create a password">
+                                   <p class="error" id="passwordError"></p>
+                            </div>
+
+
+        <!-- <div class="input-group">
+            <label>Email</label>
+            <input id="signupEmail" type="email" placeholder="Enter your email">
+            <p class="error" id="emailError"></p>
+        </div>
+
+        <div class="input-group password-box">
+            <label>Password</label>
+            <input id="signupPassword" type="password" placeholder="Create a password">
+            <span class="eye" onclick="toggleSignupPassword()"></span>
+            <p class="error" id="passwordError"></p>
+        </div> -->
+
+        <button class="btn">Sign Up</button>
+
+        <p class="link-text">
+            Already have an account? <a href="login.html">Login</a>
+        </p>
+    </form>
+</div>
+
+<script src="signup.js"></script>
+
+</body>
+</html>

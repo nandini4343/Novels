@@ -1,0 +1,86 @@
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: rgba(0,0,0,0);
+    color: #333;
+}
+
+
+.navbar ul {
+    list-style: none;
+    padding: 10px 20px;
+    display: flex;
+    gap: 20px;
+    background-color: rgba(0,0,0,0);
+    margin: 0;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+.book-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 500px; 
+    padding: 20px 0;
+}
+
+
+.page {
+    width: 800px; 
+    background-color: rgba(0,0,0,0);
+    padding: 40px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    border-radius: 8px;
+}
+
+.centered-title {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 3em;
+    /* display: block;           
+    text-align: center;      
+    margin: 5 auto 50px auto;  
+    font-size: 3em;         
+    font-weight: bold;       
+    color: #333;  */
+}
+
+
+.story-container {
+    text-align: center;
+}
+
+
+.Pictures {
+    display:flex;
+    justify-content: center;
+    text-align: center;
+    margin: 40px ;
+}
+
+.Pictures img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+ 
+.story-container p {
+    margin-bottom: 10px;
+}
+
+ 
+@media (max-width: 850px) {
+    .page {
+        width: 95%;
+        padding: 20px;
+    }
+}
